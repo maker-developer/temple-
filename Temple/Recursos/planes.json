@@ -1,0 +1,142 @@
+{
+  "planes": [
+    {"id": "gimnasio-2", "lugar": "gimnasio", "dias": 2, "nombre": "Cuerpo completo, 2 días", "resumen": "Todo el cuerpo en cada sesión. Lo mínimo que de verdad rinde.", "semana": ["gim-a", "cardio-suave", "descanso", "gim-b", "cardio-suave", "cardio-largo", "descanso"]},
+    {"id": "gimnasio-3", "lugar": "gimnasio", "dias": 3, "nombre": "Cuerpo completo, 3 días", "resumen": "Cada músculo varias veces por semana, con un día de aire entre sesiones.", "semana": ["gim-a", "cardio-suave", "gim-b", "movilidad", "gim-c", "cardio-largo", "descanso"]},
+    {"id": "gimnasio-4", "lugar": "gimnasio", "dias": 4, "nombre": "Torso y pierna, 4 días", "resumen": "Dos veces torso y dos veces pierna. Más series sin alargar las sesiones.", "semana": ["torso-a", "pierna-a", "cardio-suave", "torso-b", "pierna-b", "cardio-largo", "descanso"]},
+    {"id": "gimnasio-5", "lugar": "gimnasio", "dias": 5, "nombre": "Torso, pierna y especialización, 5 días", "resumen": "Volumen alto repartido en cinco sesiones. Pide dormir y comer bien.", "semana": ["torso-a", "pierna-a", "empuje", "tiron", "pierna-b", "cardio-largo", "movilidad"]},
+    {"id": "casa-2", "lugar": "casa", "dias": 2, "nombre": "En casa, 2 días", "resumen": "Todo el cuerpo con mancuernas y tu propio peso.", "semana": ["casa-a", "cardio-suave", "descanso", "casa-b", "cardio-suave", "cardio-largo", "descanso"]},
+    {"id": "casa-3", "lugar": "casa", "dias": 3, "nombre": "En casa, 3 días", "resumen": "Tres sesiones de todo el cuerpo con mancuernas y tu propio peso.", "semana": ["casa-a", "cardio-suave", "casa-b", "movilidad", "casa-c", "cardio-largo", "descanso"]},
+    {"id": "casa-4", "lugar": "casa", "dias": 4, "nombre": "Torso y pierna en casa, 4 días", "resumen": "Dos veces torso y dos veces pierna, sin salir de casa.", "semana": ["torso-casa-a", "pierna-casa-a", "cardio-suave", "torso-casa-b", "pierna-casa-b", "cardio-largo", "descanso"]}
+  ],
+  "sesiones": [
+    {"id": "gim-a", "nombre": "Cuerpo completo A", "tipo": "fuerza", "ejercicios": [
+      {"id": "sentadilla", "series": 3, "reps": "6-10", "reserva": 2, "descanso": 150, "principal": true},
+      {"id": "press-banca", "series": 4, "reps": "6-10", "reserva": 2, "descanso": 150, "principal": true},
+      {"id": "remo-polea", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "curl-femoral", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 90},
+      {"id": "laterales", "series": 3, "reps": "12-20", "reserva": 2, "descanso": 75},
+      {"id": "plancha", "series": 3, "reps": "30-45", "descanso": 60}
+    ]},
+    {"id": "gim-b", "nombre": "Cuerpo completo B", "tipo": "fuerza", "ejercicios": [
+      {"id": "peso-muerto-rumano", "series": 3, "reps": "6-10", "reserva": 2, "descanso": 150, "principal": true},
+      {"id": "press-hombros", "series": 3, "reps": "6-10", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "jalon", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "prensa", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 120},
+      {"id": "curl-biceps", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "triceps-polea", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75}
+    ]},
+    {"id": "gim-c", "nombre": "Cuerpo completo C", "tipo": "fuerza", "ejercicios": [
+      {"id": "zancadas", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "press-inclinado", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "remo-mancuerna", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "empuje-cadera", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120},
+      {"id": "talones", "series": 4, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "encogimiento-polea", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75}
+    ]},
+    {"id": "torso-a", "nombre": "Torso A", "tipo": "fuerza", "ejercicios": [
+      {"id": "press-banca", "series": 4, "reps": "6-10", "reserva": 2, "descanso": 150, "principal": true},
+      {"id": "remo-polea", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "press-hombros", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "jalon", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120},
+      {"id": "curl-biceps", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "triceps-polea", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75}
+    ]},
+    {"id": "pierna-a", "nombre": "Pierna A", "tipo": "fuerza", "ejercicios": [
+      {"id": "sentadilla", "series": 4, "reps": "6-10", "reserva": 2, "descanso": 150, "principal": true},
+      {"id": "peso-muerto-rumano", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "prensa", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "curl-femoral", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 90},
+      {"id": "talones", "series": 4, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "plancha", "series": 3, "reps": "30-45", "descanso": 60}
+    ]},
+    {"id": "torso-b", "nombre": "Torso B", "tipo": "fuerza", "ejercicios": [
+      {"id": "press-inclinado", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "dominadas", "series": 3, "reps": "5-10", "reserva": 2, "descanso": 150, "principal": true},
+      {"id": "remo-mancuerna", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "laterales", "series": 4, "reps": "12-20", "reserva": 2, "descanso": 75},
+      {"id": "aperturas", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "curl-martillo", "series": 2, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "triceps-cabeza", "series": 2, "reps": "10-15", "reserva": 2, "descanso": 75}
+    ]},
+    {"id": "pierna-b", "nombre": "Pierna B", "tipo": "fuerza", "ejercicios": [
+      {"id": "empuje-cadera", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "zancadas", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "curl-femoral", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "extension-cuadriceps", "series": 3, "reps": "12-15", "reserva": 2, "descanso": 90},
+      {"id": "talones", "series": 4, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "encogimiento-polea", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75}
+    ]},
+    {"id": "empuje", "nombre": "Empuje", "tipo": "fuerza", "ejercicios": [
+      {"id": "press-inclinado", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "press-hombros", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "aperturas", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75, "principal": true},
+      {"id": "laterales", "series": 3, "reps": "12-20", "reserva": 2, "descanso": 75},
+      {"id": "triceps-cabeza", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75}
+    ]},
+    {"id": "tiron", "nombre": "Tirón", "tipo": "fuerza", "ejercicios": [
+      {"id": "dominadas", "series": 4, "reps": "5-10", "reserva": 2, "descanso": 150, "principal": true},
+      {"id": "remo-mancuerna", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "tiron-cara", "series": 3, "reps": "12-20", "reserva": 2, "descanso": 75, "principal": true},
+      {"id": "curl-martillo", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "granjero", "series": 3, "reps": "30-45", "descanso": 90}
+    ]},
+    {"id": "casa-a", "nombre": "Casa A", "tipo": "fuerza", "ejercicios": [
+      {"id": "goblet", "series": 4, "reps": "8-15", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "flexiones", "series": 4, "reps": "8-20", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "remo-mancuerna", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "puente", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "laterales", "series": 3, "reps": "12-20", "reserva": 2, "descanso": 75},
+      {"id": "plancha", "series": 3, "reps": "30-45", "descanso": 60}
+    ]},
+    {"id": "casa-b", "nombre": "Casa B", "tipo": "fuerza", "ejercicios": [
+      {"id": "peso-muerto-rumano", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "press-hombros", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "remo-mancuerna", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "bulgara", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 90},
+      {"id": "curl-biceps", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "triceps-cabeza", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75}
+    ]},
+    {"id": "casa-c", "nombre": "Casa C", "tipo": "fuerza", "ejercicios": [
+      {"id": "zancadas", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "press-suelo", "series": 4, "reps": "8-15", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "remo-mancuerna", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "puente", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "talones", "series": 4, "reps": "12-20", "reserva": 2, "descanso": 75},
+      {"id": "bicho-muerto", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 60}
+    ]},
+    {"id": "torso-casa-a", "nombre": "Torso A", "tipo": "fuerza", "ejercicios": [
+      {"id": "flexiones", "series": 4, "reps": "8-20", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "remo-mancuerna", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "press-hombros", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "laterales", "series": 3, "reps": "12-20", "reserva": 2, "descanso": 75},
+      {"id": "curl-biceps", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "triceps-cabeza", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75}
+    ]},
+    {"id": "pierna-casa-a", "nombre": "Pierna A", "tipo": "fuerza", "ejercicios": [
+      {"id": "goblet", "series": 4, "reps": "8-15", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "peso-muerto-rumano", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 120, "principal": true},
+      {"id": "zancadas", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "talones", "series": 4, "reps": "12-20", "reserva": 2, "descanso": 75},
+      {"id": "plancha", "series": 3, "reps": "30-45", "descanso": 60}
+    ]},
+    {"id": "torso-casa-b", "nombre": "Torso B", "tipo": "fuerza", "ejercicios": [
+      {"id": "press-suelo", "series": 4, "reps": "8-15", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "remo-mancuerna", "series": 4, "reps": "10-15", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "laterales", "series": 4, "reps": "12-20", "reserva": 2, "descanso": 75, "principal": true},
+      {"id": "curl-martillo", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "triceps-cabeza", "series": 3, "reps": "10-15", "reserva": 2, "descanso": 75},
+      {"id": "granjero", "series": 3, "reps": "30-45", "descanso": 90}
+    ]},
+    {"id": "pierna-casa-b", "nombre": "Pierna B", "tipo": "fuerza", "ejercicios": [
+      {"id": "bulgara", "series": 4, "reps": "8-12", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "puente", "series": 4, "reps": "10-15", "reserva": 2, "descanso": 75, "principal": true},
+      {"id": "goblet", "series": 3, "reps": "10-20", "reserva": 2, "descanso": 90, "principal": true},
+      {"id": "talones", "series": 4, "reps": "12-20", "reserva": 2, "descanso": 75},
+      {"id": "bicho-muerto", "series": 3, "reps": "8-12", "reserva": 2, "descanso": 60}
+    ]},
+    {"id": "cardio-suave", "nombre": "Cardio suave", "tipo": "cardio", "minutos": 40, "guia": "Caminar en cuesta, bici, elíptica o trote. A un ritmo en el que puedas hablar sin ahogarte."},
+    {"id": "cardio-largo", "nombre": "Cardio largo", "tipo": "cardio", "minutos": 50, "guia": "Elige lo que más te guste y mantén un ritmo cómodo. Es para sumar minutos, no para sufrir."},
+    {"id": "intervalos", "nombre": "Intervalos 4 × 4", "tipo": "cardio", "minutos": 40, "guia": "Calienta 10 minutos. Luego 4 veces: 4 minutos fuerte y 3 suave. Acaba con 5 minutos tranquilos."},
+    {"id": "movilidad", "nombre": "Paseo y movilidad", "tipo": "movilidad", "minutos": 25, "guia": "Camina 15 minutos y dedica otros 10 a mover cadera, hombros y espalda."}
+  ]
+}
